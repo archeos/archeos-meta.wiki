@@ -7,6 +7,7 @@ Eventually these packages will be fixed and re-loaded into our repositories (apt
 ## archeos-3d:
 
 **Cloudcompare**: neeeds to be replaced with new version with correct dependencies
+
 **Invesalius**: fixed just changing one dependency (see commit:a7aa72c)
 
 ## archeos-dendrochronology
@@ -48,8 +49,11 @@ No problematic packages here. Check if any of these packages needs to be updated
 ## archeos-photogrammetry
 
 **bundlersfm**: requires `libjpeg8` but is not present on Jessie.
+
 **cmvspmvs**: requires `libjpeg8` but is not present on Jessie.
+
 **ppt**: depends on `bundlersfm` and `cmvspmvs`.
+
 **ppt-gui**: depends on `ppt`
 
 ## archeos-publishing
