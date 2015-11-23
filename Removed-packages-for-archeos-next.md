@@ -53,6 +53,25 @@ No problematic packages here. Check if any of these packages needs to be updated
 **ppt-gui**: depends on `ppt`
 
 ## archeos-publishing
+
 No problematic packages here. Check if any of these packages needs to be updated or if new packages needs to be inserted into this section.
 
+## archeos-science
 
+No problematic packages here. Check if any of these packages needs to be updated or if new packages needs to be inserted into this section.
+
+## archeos-statistics
+
+No problematic packages here. Check if any of these packages needs to be updated or if new packages needs to be inserted into this section.
+
+## archeos-utilities
+
+No problematic packages here. Check if any of these packages needs to be updated or if new packages needs to be inserted into this section.
+
+## archeos-webgis
+
+No problematic packages here. Check if any of these packages needs to be updated or if new packages needs to be inserted into this section.
+
+## archeos-other
+
+No problematic packages here. Check if any of these packages needs to be updated or if new packages needs to be inserted into this section.
