@@ -1,0 +1,58 @@
+This page contains all packaged removed in order to make archeos-meta compatible with archeos-next.
+
+This means that archeos-meta metapackages has been tried to be installed on a vanilla Debian Jessie and discarded all ones that cannot be installed (for example because of outdated dependencies).
+
+Eventually these packages will be fixed and re-loaded into our repositories (apt.archeos.eu) or finally discarded.
+
+## archeos-3d:
+
+**Cloudcompare**: neeeds to be replaced with new version with correct dependencies
+**Invesalius**: fixed just changing one dependency (see commit:a7aa72c)
+
+## archeos-dendrochronology
+
+**tellervo**: depends on `libjogl-java` but in Jessie `libjogl2-java` is present. Consider the option to update the upstream code and dependency.
+
+## archeos-gps
+
+No problematic packages here. Check if any of these packages needs to be updated or if new packages needs to be inserted into this section.
+
+## archeos-gis
+
+No problematic packages here. Check if any of these packages needs to be updated or if new packages needs to be inserted into this section.
+
+## archeos-hardware
+
+**cura**: depends on `python-wxgtk2.8` but in Jessie `python-wxgtk3.0` is present. Consider the option to update the upstream code and dependency.
+
+## archeos-cad
+
+No problematic packages here. Check if any of these packages needs to be updated or if new packages needs to be inserted into this section.
+
+## archeos-db
+
+No problematic packages here. Check if any of these packages needs to be updated or if new packages needs to be inserted into this section.
+
+## archeos-graphics
+
+No problematic packages here. Check if any of these packages needs to be updated or if new packages needs to be inserted into this section.
+
+## archeos-internet
+
+No problematic packages here. Check if any of these packages needs to be updated or if new packages needs to be inserted into this section.
+
+## archeos-office
+
+No problematic packages here. Check if any of these packages needs to be updated or if new packages needs to be inserted into this section.
+
+## archeos-photogrammetry
+
+**bundlersfm**: requires `libjpeg8` but is not present on Jessie.
+**cmvspmvs**: requires `libjpeg8` but is not present on Jessie.
+**ppt**: depends on `bundlersfm` and `cmvspmvs`.
+**ppt-gui**: depends on `ppt`
+
+## archeos-publishing
+No problematic packages here. Check if any of these packages needs to be updated or if new packages needs to be inserted into this section.
+
+
