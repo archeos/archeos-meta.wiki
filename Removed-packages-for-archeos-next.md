@@ -6,7 +6,7 @@ Eventually these packages will be fixed and re-loaded into our repositories (apt
 
 ## archeos-3d:
 
-**Cloudcompare**: neeeds to be replaced with new version with correct dependencies
+**Cloudcompare**: neeeds to be replaced with new version with correct dependencies (WIP @ORNis)
 
 **Invesalius**: fixed just changing one dependency (see commit:a7aa72c)
 
@@ -62,9 +62,13 @@ No problematic packages here. Check if any of these packages needs to be updated
 
 **libvlfeat-utils**: not present on the Jessie repository
 
-**micmac**: is not present on Debian Jessie. Has been ported to **archeos-next** from theodoric repositories
+**micmac**: is not present on Debian Jessie. Has been ported to **archeos-next** from theodoric repositories (Will be updated by @ORNis)
 
 **rectification**: is not present on Debian Jessie. Has been ported to **archeos-next** from theodoric repositories
+
+**OpenMVG**: To be packaged (a DSFG package if possible => @ORNis)
+
+**OpenMVS**: To be packaged (a DSFG package if possible => @ORNis)
 
 ## archeos-publishing
 
