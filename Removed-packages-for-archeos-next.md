@@ -10,6 +10,8 @@ Eventually these packages will be fixed and re-loaded into our repositories (apt
 
 **Invesalius**: fixed just changing one dependency (see commit:a7aa72c)
 
+**makehuman** is not present on Debian Jessie. Has been ported to **archeos-next** from theodoric repositories
+
 ## archeos-dendrochronology
 
 **tellervo**: depends on `libjogl-java` but in Jessie `libjogl2-java` is present. Consider the option to update the upstream code and dependency.
@@ -55,6 +57,14 @@ No problematic packages here. Check if any of these packages needs to be updated
 **ppt**: depends on `bundlersfm` and `cmvspmvs`.
 
 **ppt-gui**: depends on `ppt`
+
+**libvlfeat** is now present on the official Jessie repositories (version **0.9.17+dfsg0-6+b1**, better than the our packaged version).
+
+**libvlfeat-utils**: not present on the Jessie repository
+
+**micmac**: is not present on Debian Jessie. Has been ported to **archeos-next** from theodoric repositories
+
+**rectification**: is not present on Debian Jessie. Has been ported to **archeos-next** from theodoric repositories
 
 ## archeos-publishing
 
