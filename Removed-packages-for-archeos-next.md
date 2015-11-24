@@ -58,7 +58,7 @@ No problematic packages here. Check if any of these packages needs to be updated
 
 **ppt-gui**: depends on `ppt`
 
-**libvlfeat** is now present on the official Jessie repositories (version **0.9.17+dfsg0-6+b1**, better than the our packaged version).
+**libvlfeat** is now present on the official Jessie repositories (version **0.9.17+dfsg0-6+b1**, but it's a dfsg package so it **does not** contain the sift algorithm needed buy ppt).
 
 **libvlfeat-utils**: not present on the Jessie repository
 
