@@ -80,7 +80,7 @@ No problematic packages here. Check if any of these packages needs to be updated
 
 ## archeos-statistics
 
-**rstudio**: could be imported from theodoric (`0.98.1103`) but maybe is better to fetch the new version from the [official website](https://www.rstudio.com/products/rstudio/download/)  (`0.99.498`)
+~~**rstudio**: could be imported from theodoric (`0.98.1103`) but maybe is better to fetch the new version from the [official website](https://www.rstudio.com/products/rstudio/download/)  (`0.99.498`)~~ converted to [issue #34](https://github.com/archeos/archeos-meta/issues/34)
 
 ## archeos-utilities
 
