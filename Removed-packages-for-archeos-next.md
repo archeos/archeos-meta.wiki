@@ -26,7 +26,7 @@ No problematic packages here. Check if any of these packages needs to be updated
 
 ## archeos-hardware
 
-**cura**: depends on `python-wxgtk2.8` but in Jessie `python-wxgtk3.0` is present. Consider the option to update the upstream code and dependency.
+~~**cura**: depends on `python-wxgtk2.8` but in Jessie `python-wxgtk3.0` is present. Consider the option to update the upstream code and dependency.~~ converted to [issue #35](https://github.com/archeos/archeos-meta/issues/35)
 
 ## archeos-cad
 
