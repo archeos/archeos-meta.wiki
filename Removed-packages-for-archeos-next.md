@@ -64,7 +64,7 @@ No problematic packages here. Check if any of these packages needs to be updated
 
 **micmac**: is not present on Debian Jessie. Has been ported to **archeos-next** from theodoric repositories (Will be updated by @ORNis)
 
-**rectification**: is not present on Debian Jessie. Has been ported to **archeos-next** from theodoric repositories
+~~**rectification**: is not present on Debian Jessie. Has been ported to **archeos-next** from theodoric repositories~~ Removed as not useful anymore
 
 **OpenMVG**: To be packaged (a DSFG package if possible => @ORNis)
 
